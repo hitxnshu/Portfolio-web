@@ -24,14 +24,16 @@ function App() {
     e.preventDefault()
     setIsSubmitting(true)
     
+    const formDataToSend = new FormData()
+    formDataToSend.append('access_key', '328b55e2-6474-4f3b-a193-e88e63301a8f')
+    formDataToSend.append('name', formData.name)
+    formDataToSend.append('email', formData.email)
+    formDataToSend.append('message', formData.message)
+    
     try {
-      const response = await fetch('/', {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          'form-name': 'contact',
-          ...formData
-        }).toString()
+        body: formDataToSend
       })
       
       if (response.ok) {
@@ -361,9 +363,8 @@ function App() {
               
               <div className="contact-form-section">
                 <h4 className="form-title">Send a Message</h4>
-                <form className="contact-form" onSubmit={handleSubmit} name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-                  <input type="hidden" name="form-name" value="contact" />
-                  <input type="hidden" name="bot-field" />
+                <form className="contact-form" onSubmit={handleSubmit}>
+                  <input type="hidden" name="access_key" value="328b55e2-6474-4f3b-a193-e88e63301a8f" />
                   <div className="form-group">
                     <input 
                       type="text" 
