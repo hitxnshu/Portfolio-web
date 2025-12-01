@@ -169,7 +169,7 @@ function App() {
                 building full-stack applications.
               </p>
               <p>
-                With expertise in Python, C/C++, and frontend technologies, I'm passionate about 
+                With expertise in Java and frontend technologies, I'm passionate about 
                 creating efficient, scalable solutions and continuously learning new technologies 
                 to solve complex problems.
               </p>
@@ -351,7 +351,7 @@ function App() {
                   </div>
                   <div className="contact-item">
                     <div className="contact-label">Location</div>
-                    <span className="contact-value">India</span>
+                    <span className="contact-value">Chitkara University, Punjab, India</span>
                   </div>
                 </div>
                 
@@ -410,7 +410,7 @@ function App() {
       {/* Footer */}
       <footer className="footer">
         <div className="container">
-          <p>&copy; 2024 Your Name. All rights reserved.</p>
+          <p>&copy; 2025 Hitanshu Goyal. All rights reserved.</p>
           <p className="made-by">Made with ❤️ by hitxnshu</p>
         </div>
       </footer>
